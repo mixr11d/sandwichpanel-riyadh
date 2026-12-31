@@ -1,4 +1,8 @@
 User-agent: *
 Allow: /
+Disallow: /404.html
 
-Sitemap: https://example.com/sitemap.xml
+User-agent: AdsBot-Google
+Allow: /
+
+Sitemap: https://sandwichpanel-riyadh.pages.dev/sitemap.xml
